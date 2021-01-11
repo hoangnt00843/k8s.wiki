@@ -48,14 +48,14 @@ Learning objectives
 
     + Uninstall old version
 
-      `$ sudo apt-get remove docker docker-engine docker.io containerd runc`
+       `$ sudo apt-get remove docker docker-engine docker.io containerd runc`
 
     + Install using the repository
       1. Setup the repository
 
-        `$ sudo apt-get update`
+         `$ sudo apt-get update`
 
-        `$ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common`
+         `$ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common`
 
       2. Add Docker's official GPG key:
 
@@ -66,7 +66,7 @@ Learning objectives
     
       3. Setup the stable repository
 
-        `$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
+         `$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
         
 
    + Install docker engine
@@ -78,4 +78,4 @@ Learning objectives
        
      2. Verify that Docker Engine is installed correctly by running the hello-world image.
 
-       `$ sudo docker run hello-world`
+        `$ sudo docker run hello-world`
